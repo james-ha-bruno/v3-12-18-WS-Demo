@@ -1,0 +1,18 @@
+opencollection: 1.0.0
+info:
+  name: v3-12-18-WS-Demo
+  type: workspace
+
+collections:
+  - name: Demo-Echo
+    path: collections/Demo-Echo
+  - name: Echo APIs
+    path: collections/bruno-multi-collection-gha-example/bruno-collections/bruno-echo-api-collection
+  - name: Cat Fact API
+    path: collections/bruno-multi-collection-gha-example/bruno-collections/cat-facts-api-collection
+  - name: GitHub REST API
+    path: collections/bruno-multi-collection-gha-example/bruno-collections/github-rest-api-collection
+
+specs:
+
+docs: ''

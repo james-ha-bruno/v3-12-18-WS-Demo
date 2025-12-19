@@ -1,0 +1,22 @@
+meta {
+  name: echo bruno
+  type: http
+  seq: 1
+}
+
+post {
+  url: https://echo.usebruno.com
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "james"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

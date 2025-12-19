@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "Demo-Echo",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
